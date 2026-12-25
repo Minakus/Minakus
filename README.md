@@ -1,6 +1,6 @@
 # Hi, I'm Minakus
 
-Mechanical engineer. I build small tools and small worlds, with code.
+Just building stuff.
 
 [![One song drawn as six posters: mountain ranges, a woven rug, wild flowers, a spiral groove, a night sky and cut paper](https://raw.githubusercontent.com/Minakus/hearprint/main/docs/images/one-song.png)](https://github.com/Minakus/hearprint)
 
